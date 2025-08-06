@@ -112,7 +112,10 @@ The server should now be running at `http://localhost:3000`.
 
 ### Frontend (UI)
 
-Visit [http://localhost:3000](http://localhost:3000) to view the scoreboard and press the button to increase a user’s score.
+
+![Scoreboard UI](./public/screenshot.png)
+
+
 
 ### API
 
