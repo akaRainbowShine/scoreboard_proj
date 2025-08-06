@@ -113,7 +113,7 @@ The server should now be running at `http://localhost:3000`.
 ### Frontend (UI)
 
 
-![Scoreboard UI](./public/screenshot.png)
+![Scoreboard UI](./public/Screenshot.png)
 
 
 
